@@ -100,7 +100,7 @@
 				(offset 1.016)
 				(hide yes)
 			)
-			(exclude_from_sim yes)
+			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
 			(property "Reference" "H"
@@ -651,10 +651,9 @@
 		(at 88.9 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2140adf8-54b4-4e4f-9edc-868114c207e9")
 		(property "Reference" "H5"
 			(at 91.44 49.5299 0)
@@ -665,14 +664,12 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MIDI In"
-			(at 91.44 52.07 0)
+		(property "Value" "MIDI Din"
+			(at 91.44 52.0699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-					(italic yes)
+					(thickness 0.1588)
 				)
 				(justify left)
 			)
@@ -704,13 +701,15 @@
 				(hide yes)
 			)
 		)
-		(property "Function" "MIDI In"
-			(at 88.9 50.8 0)
+		(property "Function" "Input"
+			(at 93.98 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(italic yes)
 				)
-				(hide yes)
 			)
 		)
 		(instances
@@ -790,16 +789,15 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 101.6 50.8 0)
+		(at 114.3 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9bbf9abf-ab10-4aee-af8f-251de8d5f3c0")
 		(property "Reference" "H6"
-			(at 104.14 49.5299 0)
+			(at 116.84 49.5299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -807,20 +805,18 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MIDI Thru"
-			(at 104.14 52.07 0)
+		(property "Value" "MIDI Din"
+			(at 116.84 52.0699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-					(italic yes)
+					(thickness 0.1588)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "SynthStuff:MIDI_Din_Cutout"
-			(at 101.6 50.8 0)
+			(at 114.3 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -829,7 +825,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 101.6 50.8 0)
+			(at 114.3 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -838,7 +834,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 101.6 50.8 0)
+			(at 114.3 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -846,13 +842,15 @@
 				(hide yes)
 			)
 		)
-		(property "Function" "MIDI Thru"
-			(at 101.6 50.8 0)
+		(property "Function" "Thru"
+			(at 119.38 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(italic yes)
 				)
-				(hide yes)
 			)
 		)
 		(instances
@@ -1053,7 +1051,7 @@
 				(hide yes)
 			)
 		)
-		(property "Function" "GND"
+		(property "Function" "Panel GND"
 			(at 48.26 280.67 90)
 			(effects
 				(font
