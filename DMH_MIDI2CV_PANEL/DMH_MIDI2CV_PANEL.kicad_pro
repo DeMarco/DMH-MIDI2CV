@@ -52,7 +52,20 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_over_copper|64500000|97514259|d2013e8f-2325-4718-aa9a-a30ee4185fe4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_overlap|65000000|97750000|94e9ead2-e1af-4dc9-9ded-d0aa83e41c4d|d2013e8f-2325-4718-aa9a-a30ee4185fe4",
+          ""
+        ],
+        [
+          "silk_overlap|65000000|97750000|d2013e8f-2325-4718-aa9a-a30ee4185fe4|db9c7853-873f-4e03-9399-1ef392366dbd",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
